@@ -202,7 +202,8 @@ fn is_model_missing(head: &str) -> bool {
 /// model* a failure is about. The status-code rules guard the same hazard by
 /// checking 4xx last; a wording cannot be ordered out of reach that way, so it
 /// is scoped instead.
-fn provider_head(lower: &str) -> &str {
+#[must_use]
+pub fn provider_head(lower: &str) -> &str {
     lower
         .find(" stderr:\n")
         .map_or(lower, |at| &lower[..lower[..at].rfind('\n').unwrap_or(0)])

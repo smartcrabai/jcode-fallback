@@ -74,11 +74,11 @@ The crate is not published to crates.io. Releases are git tags; depend on one:
 
 ```toml
 [dependencies]
-jcode-fallback = { git = "https://github.com/smartcrabai/jcode-fallback", tag = "vX.Y.Z" }
+jcode-fallback = { git = "https://github.com/smartcrabai/jcode-fallback", tag = "v0.1.0" }
 ```
 
-No tag exists yet. Until the first one, pin a commit with `rev`. The minimum
-supported Rust version is 1.95.
+Tags are never moved. While the version is 0.x, a minor release may break the
+API. The minimum supported Rust version is 1.95.
 
 ## License
 

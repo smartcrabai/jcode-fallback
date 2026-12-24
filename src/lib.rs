@@ -24,7 +24,7 @@ mod decision;
 pub use backoff::{backoff_delay, parse_retry_after};
 pub use classify::{
     RetryClass, classify_limited_message, classify_retryable, failure_detail, is_auth_failure,
-    is_limit_message, is_rate_limited, names_rate_limit,
+    is_limit_message, is_rate_limited, names_rate_limit, provider_head,
 };
 pub use cooldown::CooldownTable;
 pub use decision::{FailedAttempt, NextAction, next_action};
