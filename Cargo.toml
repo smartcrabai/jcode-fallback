@@ -1,0 +1,18 @@
+[package]
+name = "jcode-fallback"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Failure classification and model-fallback decisions shared by Cruise and EHT"
+license = "Apache-2.0"
+repository = "https://github.com/smartcrabai/jcode-fallback"
+publish = false
+
+[dependencies]
+
+[lints.clippy]
+allow_attributes = "deny"
+dbg_macro = "deny"
+expect_used = "deny"
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"
