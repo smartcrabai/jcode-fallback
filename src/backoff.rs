@@ -11,7 +11,7 @@ const RETRY_AFTER_CLAMP: Duration = Duration::from_mins(1);
 /// Characters scanned after a `Retry-After` marker while looking for its value.
 const HINT_SCAN_CHARS: usize = 24;
 
-/// The server's own retry hint, clamped to [`RETRY_AFTER_CLAMP`].
+/// The server's own retry hint, clamped to 60 seconds.
 ///
 /// Recognizes the `retry-after-ms` (milliseconds) and `Retry-After` (seconds)
 /// header wordings providers echo into their error text. A zero hint is
